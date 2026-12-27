@@ -1,0 +1,38 @@
+body {
+    background-color: #5d96f0;
+    color: #0c0905;
+    font-family: 'Arial', sans-serif;
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+h1 {
+    color: #252b87;
+}
+
+button,
+input {
+    padding: 14px;
+    border-radius: 10px;
+    border: 1px solid #d4a24c;
+}
+
+button {
+    background: #697ae7;
+    cursor: pointer;
+}
+
+form {
+    display: flex;
+    gap: 10px;
+}
+
+input {
+    flex: 1;
+}
+
+input,
+button {
+    font-size: 16px;
+}
